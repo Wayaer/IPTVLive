@@ -1,0 +1,32 @@
+# Gradle / Android build outputs
+.gradle/
+.kotlin/
+**/build/
+*.apk
+*.aab
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local machine configuration
+/local.properties
+/gradle/gradle-daemon-jvm.properties
+/local.properties.*
+keystore.properties
+*.jks
+*.keystore
+
+# IDE and tool data
+.idea/
+*.iml
+.workbuddy/
+
+# Scratch / generated experiments
+/scratch/
+
+# Debug screenshots
+/shots/
+
+# OS files
+.DS_Store
+Thumbs.db

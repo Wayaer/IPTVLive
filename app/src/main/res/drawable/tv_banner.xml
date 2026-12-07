@@ -1,0 +1,38 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+
+    <path
+        android:fillColor="#0A0E14"
+        android:pathData="M0,0h320v180h-320z" />
+
+    <path
+        android:fillColor="#12243F"
+        android:pathData="M0,0h320v6h-320z" />
+
+    <!-- 播放按钮 -->
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M118,62m-26,0a26,26 0 1,0 52,0a26,26 0 1,0 -52,0" />
+    <path
+        android:fillColor="#0A0E14"
+        android:pathData="M110,50L132,62L110,74z" />
+
+    <!-- 文字块示意条 -->
+    <path
+        android:fillColor="#1E3A5F"
+        android:pathData="M158,50h96a4,4 0 0 1 4,4v0a4,4 0 0 1 -4,4h-96a4,4 0 0 1 -4,-4v0a4,4 0 0 1 4,-4z" />
+    <path
+        android:fillColor="#16233C"
+        android:pathData="M158,68h64a3,3 0 0 1 3,3v0a3,3 0 0 1 -3,3h-64a3,3 0 0 1 -3,-3v0a3,3 0 0 1 3,-3z" />
+
+    <!-- 底部进度条 -->
+    <path
+        android:fillColor="#1B2942"
+        android:pathData="M24,140h272a2,2 0 0 1 0,4h-272a2,2 0 0 1 0,-4z" />
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M24,140h96a2,2 0 0 1 0,4h-96a2,2 0 0 1 0,-4z" />
+</vector>
